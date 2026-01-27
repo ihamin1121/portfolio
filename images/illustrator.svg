@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff9a00;
+      }
+
+      .cls-2 {
+        fill: #300;
+      }
+    </style>
+  </defs>
+  <rect class="cls-2" y="-1.31" width="300" height="301.31" rx="60" ry="60"/>
+  <g>
+    <path class="cls-1" d="M133.78,82.16h-31.56l-50.1,140.98h35.67l8.1-26.51h45.05l7.74,26.51h35.67l-50.57-140.98ZM103.51,170.36l14.72-48.62,14.72,48.62h-29.45Z"/>
+    <path class="cls-1" d="M194.09,118.64h31.96v104.5h-31.96s.18-104.68,0-104.5Z"/>
+    <ellipse class="cls-1" cx="210.07" cy="91.6" rx="17.62" ry="16.04"/>
+  </g>
+</svg>

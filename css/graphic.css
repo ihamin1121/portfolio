@@ -1,0 +1,257 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* reset */
+* {margin: 0; padding: 0;}
+li {list-style: none;}
+a {text-decoration: none; color: inherit;}
+/* basic font */
+body {
+  font:14px/1.6 "Noto Sans KR", sans-serif;
+  color: #333; 
+  background: #FEFCF9;
+}
+
+:root{
+  --main-color : #4A70A9;
+  --bg-color : #FEFCF9;
+  --dark-bg : #f3ede9;
+}
+
+.inner{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* header */
+
+header{
+  position: fixed;
+  width: 100%;
+  height: 100px;
+  text-align: center;
+  z-index: 100;
+}
+header .inner{}
+header h1{
+  font-family: "Petit Formal Script", cursive;
+  color: var(--main-color);
+}
+header nav{
+  font-family: "Montserrat", sans-serif;
+}
+header nav>ul{
+  display: flex;
+  justify-content: center;
+}
+header nav>ul>li{}
+header nav>ul>li>a{
+  display: block;
+  padding: 10px;
+  margin: 10px 40px 0 40px;
+  font-weight: bold;
+  box-sizing: border-box;
+  color: var(--main-color);
+}
+header nav>ul>li:hover>a{
+  border-bottom: 2px solid var(--main-color);
+}
+
+header nav>ul>li>.sub{}
+header nav>ul>li>.sub>ul{
+  display: none;
+  width: 100px;
+  margin: 0 auto;
+}
+header nav>ul>li:hover>.sub>ul{
+  display: block;
+}
+header nav>ul>li>.sub>ul>li{
+  padding: 10px;
+  background: var(--dark-bg);
+  opacity: .7;
+}
+header nav>ul>li>.sub>ul>li>a{
+  display: block;
+  font-weight: bold;
+}
+header nav>ul>li>.sub>ul>li:hover>a{
+  text-decoration: underline;
+  color: var(--main-color);
+}
+
+/* title */
+#title{
+  padding-top: 100px;
+  width: 100%;
+  height: 300px;
+  background: url(../images/graphic_title.jpg) no-repeat center/cover;
+}
+
+/* container */
+#container{
+  margin: 100px 0;
+}
+#container .inner{
+  display: flex;
+  flex-wrap: wrap;
+}
+#container article{
+  margin: 10px;
+}
+#container article .card{
+  position: relative;
+  width: 280px;
+  height: 280px;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+}
+#container article .card img{
+  display: block;
+  width: 100%;
+}
+
+#container article .card .over {
+  position: absolute;
+  inset: 0;
+  background: rgba(27, 53, 93, 0.6);
+  color: #fff;
+
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+#container article .card:hover .over,
+#container article .card:focus-visible .over {
+  opacity: 1;
+}
+
+/* 팝업*/
+
+/* 배경 고정 */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* 오버레이 */
+.work-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  z-index: 2000;
+}
+
+.work-overlay.active {
+  display: block;
+}
+
+/* 모달 박스 */
+.work-modal {
+  font-family: "Montserrat", sans-serif;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(1200px, 92vw);
+  height: 90vh;
+  background: var(--bg-color);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* 닫기 버튼 */
+.work-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(88, 116, 159, 0.25);
+  color: var(--main-color);
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* 여기서만 스크롤 */
+.work-body {
+  height: 100%;
+  overflow: auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.work-body img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+/* 상단 고정 바 */
+.work-header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+
+  padding: 16px 20px;
+  background: var(--bg-color);
+  backdrop-filter: blur(6px);
+  color: var(--main-color);
+}
+
+.work-header h2 {
+  font-size: 18px;
+  line-height: 1.2;
+}
+.work-header p {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* 스크롤 영역 */
+.work-body {
+  height: calc(100% - 64px);
+  overflow: auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.work-body img {
+  width: 100%;
+  display: block;
+}
+
+/* footer */
+footer{
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  color: var(--main-color);
+  text-align: center;
+  height: 50px;
+  line-height: 50px;
+  background: var(--dark-bg);
+}
+
+@media screen and (max-width:539px) {
+  #container .inner{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

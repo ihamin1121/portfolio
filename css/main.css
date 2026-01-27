@@ -1,0 +1,347 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* reset */
+* {margin: 0; padding: 0;}
+li {list-style: none;}
+a {text-decoration: none; color: inherit;}
+/* basic font */
+body {
+  font:14px/1.6 "Noto Sans KR", sans-serif;
+  color: #333; 
+  background: #FEFCF9;
+}
+
+:root{
+  --main-color : #4A70A9;
+  --bg-color : #FEFCF9;
+  --dark-bg : #F3EDE9;
+}
+
+.inner{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* header */
+
+header{
+  position: fixed;
+  width: 100%;
+  height: 100px;
+  text-align: center;
+  z-index: 100;
+}
+header .inner{}
+header h1{
+  font-family: "Petit Formal Script", cursive;
+  color: var(--main-color);
+}
+header nav{
+  font-family: "Montserrat", sans-serif;
+}
+header nav>ul{
+  display: flex;
+  justify-content: center;
+}
+header nav>ul>li{}
+header nav>ul>li>a{
+  display: block;
+  padding: 10px;
+  margin: 10px 40px 0 40px;
+  font-weight: bold;
+  box-sizing: border-box;
+  color: var(--main-color);
+}
+header nav>ul>li:hover>a{
+  border-bottom: 2px solid var(--main-color);
+}
+
+header nav>ul>li>.sub{}
+header nav>ul>li>.sub>ul{
+  display: none;
+  width: 100px;
+  margin: 0 auto;
+}
+header nav>ul>li:hover>.sub>ul{
+  display: block;
+}
+header nav>ul>li>.sub>ul>li{
+  padding: 10px;
+  background: var(--dark-bg);
+  opacity: .7;
+}
+header nav>ul>li>.sub>ul>li>a{
+  display: block;
+  font-weight: bold;
+}
+header nav>ul>li>.sub>ul>li:hover>a{
+  text-decoration: underline;
+  color: var(--main-color);
+}
+
+/* intro */
+#intro{
+  background: url(../images/main_bg.jpg) no-repeat center/cover;
+  max-width: 100%;
+  height: 100vh;
+}
+
+
+/* container */
+
+#container{
+  margin: 200px 0 300px 0;
+}
+#container .inner{
+  max-width: 740px;
+}
+#container .introduce{}
+#container .introduce .qna_wrap{
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+#container .introduce .name{
+  font-weight: 300;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+#container .introduce span{
+  font-weight: bold;
+  color: var(--main-color);
+}
+
+#container .introduce .qna {}
+#container .introduce .qna .big {
+ font-weight: bold;
+ color: #333;
+}
+#container .introduce .qna h3{
+  font-weight: 340;
+}
+#container .introduce .qna .point{
+  font-weight: bold;
+  color: var(--main-color);
+}
+#container .introduce .qna .answer{
+  display: flex;
+  margin: 20px 0;
+}
+#container .introduce .qna .answer h3{
+  padding-right: 10px;
+}
+#container .introduce .qna .answer p{
+  width: 400px;
+  line-height: 2;
+}
+
+#container .introduce .proflie_image{}
+#container .introduce .proflie_image img{
+  width: 210px;
+}
+
+/* program */
+
+#used {
+  margin-bottom: 300px ;
+}
+#used .inner{
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+}
+#used .inner h3{
+  font-weight: 300;
+  font-size: 25px;
+}
+#used .inner h3 span{
+  font-weight: bold;
+  color: var(--main-color);
+}
+#used .program_wrap{
+  margin-top: 80px;
+}
+#used .program_wrap .pro{
+  display: flex;
+}
+#used .program_wrap .pro>li{
+  position: relative;
+  flex: 1;
+  cursor: pointer;
+}
+#used .program_wrap .pro>li>img{
+  width: 100px;
+  opacity: 0.3;
+  transition: .5s;
+}
+#used .program_wrap .pro>li:hover>img{
+  opacity: 1;
+}
+#used .program_wrap .pro>li:hover>.percent{
+  display: block;
+}
+
+#used .program_wrap .pro>li>.percent {
+  position: absolute;
+  top: -54px;
+  left: 32px;
+  opacity: 1;
+  display: none;
+  animation: jump 1.2s infinite;
+}
+#used .program_wrap .pro>li>.percent>li {}
+#used .program_wrap .pro>li>.percent>li>p {
+  background: #333;
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+#used .program_wrap .pro>li>.percent>li>.triangle {
+  position: absolute;
+  left: 27px;
+  top: 36px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 8px 0px 8px;
+  border-color: #333 transparent transparent transparent;
+}
+
+@keyframes jump {
+  from{
+    left: 32px;
+    top: -54px;
+  }
+  50%{
+    left: 32px;
+    top: -62px;
+  }
+  to{
+    left: 32px;
+    top: -54px;
+  }
+}
+
+/* works */
+
+#works{
+  margin-bottom: 300px ;
+}
+#works .inner{
+  max-width: 1200px;
+}
+#works h3{
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  font-size: 25px;
+  color: var(--main-color);
+}
+#works .inner>ul{
+  display: flex;
+  justify-self: center;
+  align-self: center;
+  margin-top: 60px;
+}
+#works .inner>ul>li{
+  width: 280px;
+  height: 160px;
+  margin: 0 10px;
+  background-image: radial-gradient(ellipse,rgba(74, 112, 169, .8) 0%, rgba(255, 251, 248, 1) 70%);
+  transition: .8s;
+}
+#works .inner>ul>li>a{
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  text-align: center;
+  line-height: 160px;
+  font-size: 20px;
+  color: var(--bg-color);
+  transition: .8s;
+}
+#works .inner>ul>li:hover{
+  background-image: radial-gradient(ellipse,rgba(74, 112, 169, .3) 0%, rgba(255, 251, 248, 1) 70%);
+}
+#works .inner>ul>li:hover>a{
+  color: var(--main-color);
+}
+
+/* contact */
+
+#contact{
+  margin-bottom: 200px ;
+}
+#contact .inner{
+  font-family: "Montserrat", sans-serif;
+}
+#contact h3{
+  font-weight: bold;
+  font-size: 25px;
+  color: var(--main-color);
+  text-align: center;
+  margin-bottom: 60px;
+}
+#contact table{
+  margin: 0 auto;
+  line-height: 3;
+  font-size: 16px;
+  font-weight: bold;
+}
+#contact th{
+  text-align: left;
+  color: #888;
+  padding-right: 30px;
+}
+#contact td{
+  color: var(--main-color);
+}
+
+
+/* footer */
+footer{
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  color: var(--main-color);
+  text-align: center;
+  height: 50px;
+  line-height: 50px;
+  background: var(--dark-bg);
+}
+
+@media screen and (max-width:539px) {
+  #intro{
+    width: 100%;
+    height: 500px;
+  }
+  #container .qna_wrap{
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+  }
+  #container .qna_wrap .proflie_image{
+    margin: 20px auto ;
+  }
+  #container .qna_wrap .qna{
+    margin: 20px auto ;
+  }
+  #container .name{
+    text-align: center;
+  }
+
+  #used .pro{
+    flex-wrap: wrap;
+  }
+  #used .pro>li{
+    margin: 20px;
+  }
+
+  #works .inner{
+    width: 100%;
+  }
+  #works ul{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

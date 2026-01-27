@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hamin's portfolio-UXUI</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/uxui.css">
+  <script src="js/uxui.js"></script>
+</head>
+<body>
+  <header>
+    <div class="inner">
+      <h1><a href="index.html">Hamin</a></h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li>
+            <a href="index.html">Works</a>
+            <div class="sub">
+              <ul>
+                <li><a href="uxui.html">UXUI</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="graphic.html">Graphics</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="index.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="title"></div>
+  <div id="container">
+    <div class="inner">
+      <article>
+        <button class="card" data-work="./images/uxui1_long.jpg" data-title="에어부산 리디자인" data-category="Web / UXUI Design">
+          <img src="./images/uxui1_preview.jpg" alt="">
+          <div class="over">
+            <h2>에어부산 리디자인</h2>
+            <p>Web / UXUI Design</p>
+          </div>
+        </button>
+      </article>
+      <article>
+        <button class="card" data-work="./images/uxui2_long.jpg" data-title="오늘의 주방" data-category="UXUI Design">
+          <img src="./images/uxui2_preview.jpg" alt="">
+          <div class="over">
+            <h2>오늘의 주방</h2>
+            <p>UXUI Design</p>
+          </div>
+        </button>
+      </article>
+    </div>
+  </div>
+  <div class="work-overlay" id="workOverlay">
+   <div class="work-modal">
+     <!-- 상단 고정 영역 -->
+     <div class="work-header">
+        <div class="text">
+          <h2 id="workTitle">Project Title</h2>
+          <p id="workCategory">Web / UI Design</p>
+        </div>
+        <button class="work-close" type="button"><i class="fa-solid fa-xmark"></i></button>
+     </div>
+
+      <!-- 스크롤되는 영역 -->
+      <div class="work-body">
+        <img id="workImage" src="" alt="작품 상세 이미지">
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="inner">
+      <small>&copy; 2026 Hamin. All rights reserved.</small>
+    </div>
+  </footer>
+</body>
+</html>
